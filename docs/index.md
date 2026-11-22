@@ -73,7 +73,7 @@ I also worked on infrastructure templates, monitoring, server security and AWS c
 
 </div>
 
-## This Week's Progress (16–21 November 2026)
+## Weekly Progress Report (16–21 November 2026)
 
 This week, I worked on understanding the existing EVE backend infrastructure, recreating a similar setup in my AWS account, and deploying an application using ECS.
 
