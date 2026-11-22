@@ -73,6 +73,21 @@ I also worked on infrastructure templates, monitoring, server security and AWS c
 
 </div>
 
+## This Week's Progress (16–21 November 2026)
+
+This week, I worked on understanding the existing EVE backend infrastructure, recreating a similar setup in my AWS account, and deploying an application using ECS.
+
+- **Documentation:** Prepared documentation covering the infrastructure setup, deployment steps, configurations and related tasks.
+
+- **Manual ECS Deployment:** Deployed a Node.js application on ECS using an Application Load Balancer. Configured VPC, public and private subnets, route tables, Internet Gateway, NAT Gateway, security groups, ECR, target groups, ECS task definition and service.
+
+- **Understanding Existing EVE Infrastructure:** Reviewed the existing AWS infrastructure, including VPC networking, ECS services, IAM roles, security groups, private DNS and AWS Service Connect. Created read-only IAM policies to inspect AWS resources.
+
+- **CloudFormation Deployment:** Created multiple CloudFormation YAML templates and deployed stacks to recreate infrastructure similar to EVE in my AWS account. Provisioned VPC, public and private subnets across AZs, route tables, Internet Gateway, NAT Gateway, security groups, IAM roles and policies, Application Load Balancer (listeners and target groups), ECS cluster, task definitions and services.
+
+- **Progress Discussion:** Connected with Avdhut Sir on Saturday to demonstrate the completed work and discussed current infrastructure.
+
+
 ## What I learned
 
 Working through these tasks helped me understand how different AWS services work together.
