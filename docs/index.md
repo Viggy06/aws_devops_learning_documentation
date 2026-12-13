@@ -87,7 +87,19 @@ This week, I worked on understanding the existing EVE backend infrastructure, re
 
 - **Progress Discussion:** Connected with Avdhut Sir on Saturday to demonstrate the completed work and discussed current infrastructure.
 
-## This Week's Progress (8–12 December 2026)
+  ## Weekly Progress (21–26 November 2026)
+
+- **EAI-API Infrastructure Review:** Reviewed the existing EAI-API infrastructure, including ECS services, task definitions, Application Load Balancer, target groups, security groups, IAM roles and networking configurations. Checked for configuration issues, required updates and potential faults.
+
+- **EAI-Infra ECR Repository:** Updated the ECR repository configuration using the existing CloudFormation template. Changed the repository name to `developercio-eai-api` and Image Tag Mutability to `MUTABLE`. Uploaded the updated YAML template to the `viggnesh-templates/ecr/` folder and pushed the corresponding code changes to the required branch.
+
+- **ECR IAM Permissions:** Provided Yash with the required IAM permissions to authenticate and push container images to the EAI-Infra ECR repository.
+
+- **EAI-API Service Template:** Created a service YAML template for EAI-API and added it to the `viggnesh-templates/services/` folder for reuse during service deployment and configuration updates.
+
+- **EAI-API Force Deployment:** Performed a force deployment of the EAI-API ECS service to trigger a fresh deployment of the application tasks.
+
+## Weekly Progress (8–12 December 2026)
 
 Last week, I worked on CloudFormation-based infrastructure deployment and service setup for the EAI applications.
 
@@ -101,15 +113,18 @@ Last week, I worked on CloudFormation-based infrastructure deployment and servic
 
 ## What I learned
 
-Working through these tasks helped me understand how different AWS services work together.
+Working on these AWS tasks helped me understand how different infrastructure components work together, especially when deploying and maintaining containerised applications.
 
-- Setting up VPCs, subnets, route tables and connectivity between resources.
-- Using IAM roles and security groups to manage access.
-- Deploying applications on EC2 and ECS Fargate.
-- Working with S3, RDS, Lambda and DynamoDB.
-- Setting up monitoring with CloudWatch and Nagios.
-- Using tools such as CloudFormation and Systems Manager.
-- Troubleshooting common networking, access and server issues.
+- **AWS Networking:** Understanding VPCs, public and private subnets, route tables, Internet Gateway, NAT Gateway, VPC endpoints and private network connectivity.
+- **ECS and Fargate:** Understanding ECS clusters, task definitions, services, desired task count, container deployment, force deployments and application health checks.
+- **Load Balancing:** Configuring Application Load Balancers, listeners, target groups, security groups and health checks to route traffic to ECS services.
+- **CloudFormation:** Creating reusable YAML templates, managing stack dependencies, parameters, outputs and cross-stack references to provision AWS resources.
+- **IAM and Security:** Understanding the difference between ECS task roles and execution roles, IAM permissions, PassRole and security group rules for service-to-service communication.
+- **ECR and Docker:** Working with ECR repositories, pushing container images, repository configuration, image tag mutability and permissions required for image access.
+- **Service Discovery and Connectivity:** Understanding private DNS using AWS Cloud Map, ECS Service Connect and communication between application services, PostgreSQL and Milvus.
+- **Infrastructure Troubleshooting:** Reviewing existing AWS resources, identifying configuration issues, checking service dependencies and understanding the deployment requirements before making changes.
+
+These tasks have helped me build a better understanding of how AWS infrastructure is organised, deployed and maintained across multiple application services.
 
 ## What I'd like to work on next
 
