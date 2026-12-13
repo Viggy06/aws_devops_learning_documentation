@@ -87,7 +87,7 @@ This week, I worked on understanding the existing EVE backend infrastructure, re
 
 - **Progress Discussion:** Connected with Avdhut Sir on Saturday to demonstrate the completed work and discussed current infrastructure.
 
-  ## Weekly Progress (21–26 November 2026)
+## Weekly Progress (21–26 November 2026)
 
 - **EAI-API Infrastructure Review:** Reviewed the existing EAI-API infrastructure, including ECS services, task definitions, Application Load Balancer, target groups, security groups, IAM roles and networking configurations. Checked for configuration issues, required updates and potential faults.
 
@@ -101,7 +101,7 @@ This week, I worked on understanding the existing EVE backend infrastructure, re
 
 ## Weekly Progress (8–12 December 2026)
 
-Last week, I worked on CloudFormation-based infrastructure deployment and service setup for the EAI applications.
+This week, I worked on CloudFormation-based infrastructure deployment and service setup for the EAI applications.
 
 - **EAI-API Infrastructure Changes:** Worked on updating the EAI-API deployment infrastructure using reusable CloudFormation templates. Configured the required network resources, including private subnets, NAT Gateway routes, security groups, VPC endpoint access and service discovery. Worked on ALB configuration with HTTP/HTTPS listeners, ACM certificate integration, target groups and application routing.
 
