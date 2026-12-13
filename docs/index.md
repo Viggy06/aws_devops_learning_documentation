@@ -87,6 +87,17 @@ This week, I worked on understanding the existing EVE backend infrastructure, re
 
 - **Progress Discussion:** Connected with Avdhut Sir on Saturday to demonstrate the completed work and discussed current infrastructure.
 
+## This Week's Progress (8–12 December 2026)
+
+Last week, I worked on CloudFormation-based infrastructure deployment and service setup for the EAI applications.
+
+- **EAI-API Infrastructure Changes:** Worked on updating the EAI-API deployment infrastructure using reusable CloudFormation templates. Configured the required network resources, including private subnets, NAT Gateway routes, security groups, VPC endpoint access and service discovery. Worked on ALB configuration with HTTP/HTTPS listeners, ACM certificate integration, target groups and application routing.
+
+- **EAI-RAG Service Setup:** Created the EAI-RAG service infrastructure and supporting AWS resources. Created its ECR repository and ECS security group using reusable CloudFormation templates. Configured security group ingress rules to allow communication from EAI-API to EAI-RAG on port 8000 and enabled access to the required VPC endpoints. Also worked on network connectivity between EAI-RAG, the PostgreSQL database and the self-hosted Milvus instance by updating the respective security group rules. Reviewed and configured the required application parameters for database and Milvus connectivity.
+
+- **EAI-Analytics Setup (In Progress):** Started working on the EAI-Analytics deployment. Created its ECR repository using the existing reusable CloudFormation template. Currently working on the remaining service configuration and deployment requirements.
+
+- **Deployment Configuration:** Reviewed the deployment dependencies, required IAM permissions, existing VPC resources, ACM certificate, external DNS configuration, Secrets Manager integration and ECR image requirements to ensure the services can be deployed in the correct sequence.
 
 ## What I learned
 
