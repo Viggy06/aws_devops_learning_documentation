@@ -1,4 +1,3 @@
-
 <div class="portfolio-hero" markdown="1">
 
 <p class="hero-eyebrow">AWS · LINUX · DEVOPS</p>
@@ -134,6 +133,6 @@ I'd like to use my available time to contribute to the team's work and build on 
 - **Work on real project tasks:** I'd like to apply what I've learned to the team's environment and gradually take on production-related work with guidance.
 - **Understand the AWS setup:** Appropriate access to the AWS account would help me review the existing infrastructure, understand how the services are connected, and assist with troubleshooting or debugging when needed. I'm happy to start with read-only access and use whichever permissions are suitable.
 
-- **Note** - I had also spoken to Yatin Sir and Kartik Sir about getting more involved in the actual work. I wanted to mention it here as well and check where I could start contributing.
+- **Note:** I had also spoken to Yatin Sir and Kartik Sir about getting more involved in the actual work. I wanted to mention it here as well and check where I could start contributing.
 
 ---
